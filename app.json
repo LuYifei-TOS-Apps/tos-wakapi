@@ -1,0 +1,38 @@
+{
+  "id": "wakapi",
+  "recipe": "wakapi-v1",
+  "version": "2.18.2.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-wakapi#readme",
+  "official": "https://github.com/muety/wakapi",
+  "platforms": [
+    "x86_64",
+    "aarch64"
+  ],
+  "category": [
+    "Utilities"
+  ],
+  "languages": {
+    "en-us": {
+      "name": "Wakapi",
+      "auth": "Wakapi contributors",
+      "descript": "Collect coding activity from WakaTime-compatible editor plugins and view it on your NAS.",
+      "important": "Open port 18792 on a trusted network. Create an account and configure your editor with its API key.",
+      "release_note": "Initial TOS package for Wakapi 2.18.2."
+    },
+    "zh-cn": {
+      "name": "Wakapi",
+      "auth": "Wakapi contributors",
+      "descript": "接收兼容 WakaTime 的编辑器插件上报，在 NAS 上查看编程时长统计。",
+      "important": "请在可信网络打开 18792 端口，创建账号并在编辑器中填写 API 密钥。",
+      "release_note": "首次发布 Wakapi 2.18.2 的 TOS 安装包。"
+    },
+    "zh-hk": {
+      "name": "Wakapi",
+      "auth": "Wakapi contributors",
+      "descript": "接收相容 WakaTime 的編輯器外掛回報，在 NAS 上查看程式開發時間統計。",
+      "important": "請在受信任的網絡開啟連接埠 18792，建立帳戶並在編輯器中填寫 API 金鑰。",
+      "release_note": "首次發佈 Wakapi 2.18.2 的 TOS 安裝套件。"
+    }
+  }
+}
