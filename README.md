@@ -13,3 +13,5 @@ Wakapi 在 NAS 上接收兼容 WakaTime 的编辑器插件发送的活动记录�
 Docker 数据卷保存 SQLite 数据库和首次启动生成的密码加密用密钥。停止服务后备份整个数据卷，并限制备份的读取权限。恢复时保留数据库和密钥的对应关系，否则已有密码可能无法验证。
 
 [上游项目](https://github.com/muety/wakapi) · [客户端配置](https://github.com/muety/wakapi#client-setup) · [TOS 安装包](https://github.com/LuYifei-TOS-Apps/tos-wakapi/releases)
+
+[隐私政策](PRIVACY.md)
